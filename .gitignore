@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+coverage/
+
+# Local references & scratch
+reference/
+
+# Secrets & local runtime data
+.env
+.env.*
+auth.json
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

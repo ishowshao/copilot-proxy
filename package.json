@@ -1,0 +1,30 @@
+{
+  "name": "copilot-proxy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "copilot-proxy": "./src/main.ts"
+  },
+  "scripts": {
+    "start": "bun run src/main.ts serve",
+    "serve": "bun run src/main.ts serve",
+    "login": "bun run src/main.ts login",
+    "models": "bun run src/main.ts models",
+    "quota": "bun run src/main.ts quota",
+    "logs": "bun run src/main.ts logs",
+    "service:install": "bun run src/main.ts service install",
+    "service:uninstall": "bun run src/main.ts service uninstall",
+    "service:start": "bun run src/main.ts service start",
+    "service:stop": "bun run src/main.ts service stop",
+    "service:restart": "bun run src/main.ts service restart",
+    "service:status": "bun run src/main.ts service status",
+    "test": "bun test test/",
+    "typecheck": "tsc --noEmit",
+    "build": "bun build --compile --outfile=dist/copilot-proxy src/main.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.8.0"
+  }
+}
